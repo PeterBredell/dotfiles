@@ -12,6 +12,6 @@ Only files changed from Omarchy's defaults are tracked.
 ## Install
 
 ```sh
-git clone git@github.com:<user>/dotfiles.git ~/dotfiles
+git clone https://github.com/PeterBredell/dotfiles.git ~/dotfiles
 cd ~/dotfiles && stow --adopt -t ~ hypr mise && git diff   # --adopt pulls in existing files; review then `git checkout .` to keep repo versions
 ```
