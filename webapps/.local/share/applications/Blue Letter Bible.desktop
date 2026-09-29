@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Name=Blue Letter Bible
+Comment=Blue Letter Bible
+Exec=omarchy-launch-webapp "https://www.blueletterbible.org"
+Terminal=false
+Type=Application
+Icon=blue-letter-bible
+StartupNotify=true

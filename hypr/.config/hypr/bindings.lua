@@ -45,3 +45,6 @@ hl.unbind("SUPER + SHIFT + W")          -- Omawrite
 hl.unbind("SUPER + SHIFT + ALT + M")    -- cliamp music TUI
 hl.unbind("SUPER + CTRL + Q")           -- Omacalc
 hl.unbind("XF86Calculator")             -- Omacalc
+
+-- Bible study
+o.bind("SUPER + SHIFT + L", "Blue Letter Bible", { webapp = "https://www.blueletterbible.org", focus = true })
