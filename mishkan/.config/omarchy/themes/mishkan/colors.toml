@@ -1,0 +1,39 @@
+# Mishkan — colours of the Tabernacle: gold, blue, purple, scarlet on night linen.
+mode = "dark"
+
+# Gold is reserved for focus: active borders, focused workspace, selection tint.
+accent = "#c9a24a"
+selection = "#3b3426"
+selection_background = "#3b3426"
+selection_foreground = "#e6dcc4"
+muted = "#6b6558"
+
+background = "#12141c"
+dark_background = "#0e1016"
+darker_background = "#0a0b10"
+lighter_background = "#1b1f2c"
+
+foreground = "#e6dcc4"
+dark_foreground = "#857c6c"
+light_foreground = "#d4cab2"
+bright_foreground = "#f3ecdc"
+
+# Base hues from the palette, nudged just enough to clear 4.5:1 on the background.
+red = "#c96253"
+yellow = "#c9a24a"
+orange = "#b5773f"
+green = "#8a9a5b"
+cyan = "#7a9e9c"
+blue = "#6184b5"
+magenta = "#9878ac"
+brown = "#6b5a3e"
+
+bright_red = "#d6806e"
+bright_yellow = "#e0c27a"
+bright_green = "#a8b872"
+bright_cyan = "#99bdba"
+bright_blue = "#88a6cf"
+bright_magenta = "#b393c4"
+
+hyprland_active_border = "rgb(c9a24a)"
+hyprland_inactive_border = "rgba(2a2f3fcc)"

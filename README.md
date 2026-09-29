@@ -8,10 +8,22 @@ Only files changed from Omarchy's defaults are tracked.
 | `hypr` | `monitors.lua` | Laptop (eDP-1, 165 Hz) left, Samsung (HDMI-A-1, 143.98 Hz) right; workspaces 1–5 on the Samsung |
 | `hypr` | `bindings.lua` | Unbinds keys for removed preinstalled apps |
 | `mise` | `config.toml` | Global mise tools (claude, gh, node) |
+| `mishkan` | `omarchy/themes/mishkan/` | "Mishkan" theme: Tabernacle palette (gold accent on #12141c), Hebrew wallpapers with SVG sources |
+| `mishkan` | `omarchy/plugins/dog.workspaces/` | Workspace bar widget that colours the focused workspace with the theme accent |
+| `foot` | `foot.ini` | Noto Serif Hebrew fallback font; grapheme shaping off (it drops Hebrew letters that carry niqqud) |
 
 ## Install
 
 ```sh
 git clone https://github.com/PeterBredell/dotfiles.git ~/dotfiles
-cd ~/dotfiles && stow --adopt -t ~ hypr mise && git diff   # --adopt pulls in existing files; review then `git checkout .` to keep repo versions
+cd ~/dotfiles && stow --adopt -t ~ hypr mise mishkan foot && git diff   # --adopt pulls in existing files; review then `git checkout .` to keep repo versions
 ```
+
+After stowing, point the bar at the accent-coloured workspace widget and apply the theme:
+
+```sh
+sed -i 's/"omarchy.workspaces"/"dog.workspaces"/' ~/.config/omarchy/shell.json
+omarchy theme set mishkan
+```
+
+foot has no bidi support, so Hebrew prints in logical (left-to-right) order. For correct right-to-left display, pipe it through `fribidi --nopad --nobreak`.
