@@ -30,3 +30,9 @@ omarchy theme set mishkan
 ```
 
 foot has no bidi support, so Hebrew prints in logical (left-to-right) order. For correct right-to-left display, use `heb` from the `bash` package.
+
+![Mishkan theme wallpaper](mishkan/.config/omarchy/themes/mishkan/preview.png)
+
+## License
+
+[MIT](LICENSE). The workspace widget is adapted from [Omarchy](https://github.com/basecamp/omarchy), MIT, copyright David Heinemeier Hansson. The Blue Letter Bible icon belongs to Blue Letter Bible and is not covered by the license.
